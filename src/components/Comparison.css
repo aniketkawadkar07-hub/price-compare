@@ -1,0 +1,179 @@
+.comparison {
+  background: #f8f9fc;
+  padding: 60px 20px;
+  border-top: 1px solid #eaeaea;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.comparison-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.comparison-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.comparison-header h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #222;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+  transition: all 0.3s ease;
+  padding: 10px;
+}
+
+.close-btn:hover {
+  color: #ff6b6b;
+  transform: scale(1.1);
+}
+
+.comparison-table {
+  overflow-x: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  background: white;
+}
+
+table th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 15px;
+  min-width: 220px;
+}
+
+table th:first-child {
+  background: #f3f4f6;
+  color: #333;
+  text-align: left;
+}
+
+.product-col-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.product-image-small {
+  width: 120px;
+  height: 120px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.compare-product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-col-header:hover .compare-product-img {
+  transform: scale(1.08);
+}
+
+.product-col-header h4 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+  font-weight: 600;
+}
+
+.remove-btn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+  transform: scale(1.1);
+}
+
+table td {
+  padding: 22px 20px;
+  border-bottom: 1px solid #ececec;
+  font-size: 15px;
+}
+
+table tr.even {
+  background: #fafafa;
+}
+
+table tr.odd {
+  background: white;
+}
+
+.spec-label {
+  font-weight: 700;
+  color: #333;
+  background: #f3f4f6;
+  min-width: 180px;
+}
+
+.spec-value {
+  text-align: center;
+  font-weight: 500;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+
+  .comparison {
+    padding: 40px 15px;
+  }
+
+  .comparison-header h2 {
+    font-size: 28px;
+  }
+
+  table th,
+  table td {
+    padding: 14px 10px;
+    font-size: 13px;
+  }
+
+  .product-image-small {
+    width: 80px;
+    height: 80px;
+  }
+
+  .product-col-header h4 {
+    font-size: 12px;
+  }
+}
